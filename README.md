@@ -1,5 +1,22 @@
-<<<<<<< HEAD
-# Git PAC Project 
-=======
 # PAC_Submission
->>>>>>> 8ab49bdd4f8d0decf85524afff4d34d246086633
+
+This is a simple Python project created for the Open Source Technologies (OST) PAC assignment.
+
+## Features
+
+- Git initialization
+- Branch creation
+- Feature branch workflow
+- Merge into main branch
+- GitHub push
+- Issue tracking
+
+## Files
+
+- app.py
+- README.md
+- LICENSE
+
+## Author
+
+- Harshit Dave
